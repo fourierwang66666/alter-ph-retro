@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orlino 产品调研 · 2026年12月3日</title>
+<meta name="description" content="对 orlino.ai 的可核实调研：定位、功能、历史迭代、用户体量和付费情况。调研日期 2026-12-03，时区 Asia/Shanghai。">
+<style>
+  :root {
+    --ink: #161616;
+    --ink2: #3f3f3f;
+    --mute: #6b6b6b;
+    --line: #e7e4de;
+    --bg: #faf8f4;
+    --card: #ffffff;
+    --soft: #f1eee8;
+    --link: #0b5cab;
+    --warn: #8a4b00;
+    --warnbg: #fff4e5;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  }
+  a { color: var(--link); text-decoration-underline-offset: 2px; }
+  a:hover { text-decoration-thickness: 2px; }
+  header, main, footer { width: min(42rem, calc(100% - 2rem)); margin: 0 auto; }
+  header { padding: 2rem 0 1.25rem; }
+  .kicker { color: var(--mute); font-size: 0.82rem; letter-spacing: 0.04em; }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0.35rem 0 0.7rem; font-weight: 700; }
+  .lede { color: var(--ink2); margin: 0 0 1rem; }
+  .meta {
+    color: var(--mute);
+    font-size: 0.92rem;
+    padding: 0.85rem 1rem;
+    background: var(--soft);
+    border-radius: 12px;
+  }
+  nav.toc {
+    margin: 1.4rem 0 0.4rem;
+    padding: 1rem 1.1rem;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  nav.toc p { margin: 0 0 0.45rem; font-weight: 650; }
+  nav.toc ol { margin: 0; padding-left: 1.2rem; }
+  nav.toc li { margin: 0.2rem 0; }
+  section { padding: 1.6rem 0 0.2rem; border-top: 1px solid var(--line); margin-top: 1.6rem; }
+  h2 { font-size: 1.28rem; margin: 0 0 0.8rem; }
+  h3 { font-size: 1.05rem; margin: 1.2rem 0 0.45rem; }
+  p { margin: 0 0 0.85rem; }
+  ul, ol { margin: 0 0 0.9rem; padding-left: 1.25rem; }
+  li { margin: 0.28rem 0; }
+  .box {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 0.95rem 1.05rem;
+    margin: 0 0 1rem;
+  }
+  .box.alert { background: var(--warnbg); border-color: #f0d3a8; }
+  .box.alert strong { color: var(--warn); }
+  dl { margin: 0; }
+  dt { font-weight: 650; margin-top: 0.7rem; }
+  dt:first-child { margin-top: 0; }
+  dd { margin: 0.15rem 0 0; color: var(--ink2); }
+  table { width: 100%; border-collapse: collapse; font-size: 0.92rem; margin: 0 0 1rem; }
+  th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.5rem; border-bottom: 1px solid var(--line); }
+  th { color: var(--mute); font-weight: 600; font-size: 0.8rem; }
+  .src { font-size: 0.86rem; color: var(--mute); }
+  .sources li { overflow-wrap: anywhere; font-size: 0.92rem; }
+  footer { padding: 2rem 0 3rem; color: var(--mute); font-size: 0.88rem; }
+  @media (max-width: 520px) {
+    body { font-size: 16px; }
+    h1 { font-size: 1.5rem; }
+    table { display: block; overflow-x: auto; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">产品调研 · 公开资料交叉核对</div>
+  <h1>Orlino 是什么，现在走到哪一步</h1>
+  <p class="lede">面向个人工作与生活的多模型 AI 助手，由新加坡公司 Aiverse Tech Pte. Ltd. 运营。产品还很新：域名 2026 年 9 月才注册，桌面端仍是预览版，公开体量很小。下面五项都可以回溯到原始页面。查不到的，直接写明。</p>
+  <div class="meta">
+    调研日期：2026 年 12 月 3 日，时区 Asia/Shanghai。<br>
+    对象：<a href="https://www.orlino.ai/">https://www.orlino.ai/</a> 及同步的 <a href="https://orlino.ai/">orlino.ai</a>。<br>
+    原则：不编造数字或来源；第三方估算会单独标注，并与官方口径并列。
+  </div>
+</header>
+
+<nav class="toc" aria-label="目录">
+  <p>目录</p>
+  <ol>
+    <li><a href="#positioning">定位</a></li>
+    <li><a href="#features">功能</a></li>
+    <li><a href="#history">历史迭代</a></li>
+    <li><a href="#scale">用户体量</a></li>
+    <li><a href="#pricing">付费情况</a></li>
+    <li><a href="#gaps">资料缺口与互相矛盾之处</a></li>
+    <li><a href="#sources">查阅过的主要链接</a></li>
+  </ol>
+</nav>
+
+<main>
+<section id="positioning">
+  <h2>1. 定位</h2>
+  <p>官网把自己写成「Your AI personal agent for work and everyday life」，功能页 FAQ 则说 Orlino 是「an AI coworker for everyday people」：用白话说出要做什么，由产品挑选专家、技能、工具和模型，再交回可用结果。<a class="src" href="https://orlino.ai/">首页</a> · <a class="src" href="https://orlino.ai/features/">功能页</a></p>
+  <p>它声称要解决的问题，是把散落在标签页、笔记和后续跟进里的工作收进一个任务流：从一份 brief 做出文档、表格、演示文稿、PDF、网站，或处理邮件、日历、文件整理这类日常事务。<a class="src" href="https://orlino.ai/about/">About</a></p>
+  <p>卖给谁：公开材料面向「everyday people」，也覆盖职场与生活两端，并强调「不必会用 AI」。没有单独的企业版说明，About 页只说若代表组织使用，需有权接受条款。<a class="src" href="https://orlino.ai/features/">功能页 FAQ</a> · <a class="src" href="https://orlino.ai/terms.html">服务条款 2026-10-16</a></p>
+  <p>和谁比较：官网比较目录把 Orlino 放在 OpenAI dots、Grok Bot、ChatGPT、Meta Muse 旁边，卖点是多模型（GPT、Claude、DeepSeek、Kimi、Qwen）、文件交付物、已授权应用连接，以及后台继续跑任务。<a class="src" href="https://orlino.ai/compare/">比较目录</a> · <a class="src" href="https://orlino.ai/blog/orlino-vs-chatgpt/">vs ChatGPT</a> · <a class="src" href="https://orlino.ai/blog/openai-dots-alternative/">vs dots</a></p>
+  <div class="box">
+    <strong>一句话定位（据其官网表述归纳，非官方 slogan）：</strong><br>
+    一个面向普通人的多模型 AI 同事，把一句话任务做成可交付的文件或已完成的日常事项，敏感操作先问再做。
+  </div>
+</section>
+
+<section id="features">
+  <h2>2. 功能</h2>
+  <h3>核心能力</h3>
+  <ul>
+    <li>按任务选择「专家」：功能页宣称内置 100+ 位工作与生活专家。这是官方营销数字，本次没有逐项点算。<a class="src" href="https://orlino.ai/features/">来源</a></li>
+    <li>办公交付物：一份 brief 可生成文档、表格、演示和 PDF；也可做数据分析、演示叙事、小型网站或作品集。<a class="src" href="https://orlino.ai/">首页</a></li>
+    <li>图像与视频：可按提示生成或编辑图像；视频目前更偏向「想法、分镜和示例」，不是已证实的完整成片工具。<a class="src" href="https://orlino.ai/">首页</a></li>
+    <li>连接应用：首页列出 Gmail、Google Drive、Google Calendar、Notion、GitHub、Lark、Linear；集成目录写有「当前 117 个服务」，并支持自备 MCP。目录本身不会开通授权，需在应用内确认权限。<a class="src" href="https://orlino.ai/integrations/">集成目录</a></li>
+    <li>多模型：任务中可选 GPT、Claude、DeepSeek、Kimi、Qwen。模型指南另外写了 Gemini 4，和首页「五个模型家族」并不完全一致，需以账户内模型列表为准。<a class="src" href="https://orlino.ai/models/">模型页</a></li>
+    <li>控制与记忆：支付、发送、删除、提交前要确认；可查看步骤并撤销；桌面端宣称文件留在本机；记忆可查看和删除。<a class="src" href="https://orlino.ai/features/">功能页</a></li>
+    <li>浏览器工具入口：图像、对话、修图、故事、演示、Logo，以及一组圣诞主题工具，宣传「Free to start」。<a class="src" href="https://orlino.ai/tools/">工具页</a></li>
+  </ul>
+  <h3>关键流程</h3>
+  <p>常见路径是：用 Google / Apple / GitHub / 邮箱 / 手机登录 → 用一句话或文件提出任务 → 系统选用专家、模型和已授权连接 → 在需要对外产生效果时停下来确认 → 用户审阅后再改。桌面端还强调：可以在本机文件和应用程序里继续工作，人离开后任务不停，电脑关掉则转云端。<a class="src" href="https://orlino.ai/features/">功能页</a> · <a class="src" href="https://orlino.ai/">首页登录说明</a></p>
+  <h3>平台</h3>
+  <div class="box">
+    <dl>
+      <dt>Web</dt>
+      <dd>已上线。登录入口 <a href="https://cloud.orlino.ai/gateway/auth/login">cloud.orlino.ai</a>。About 页写「The web app is available now」。</dd>
+      <dt>桌面</dt>
+      <dd>官方提供 Mac（Apple Silicon 与 Intel）和 64 位 Windows 安装包。公开 changelog 在 2026 年 11 月 3 日列出 Mac <code>0.1.0-preview.2</code>、Windows <code>0.0.11</code>，仍是预览版。下载页：<a href="https://orlino.ai/resources.html#download">resources.html#download</a>。</dd>
+      <dt>Android</dt>
+      <dd>官方下载页写「Coming soon」，但 Google Play 上已有由 AIVANA 发布的「Orlino」，包名 <code>ai.orlino.app</code>。<a class="src" href="https://play.google.com/store/apps/details?id=ai.orlino.app">Play 链接</a> 这条矛盾见第 6 节。</dd>
+      <dt>iOS</dt>
+      <dd>官方下载页写「Coming soon」。条款提到 iOS 应用和 App Store 订阅，但 2026 年 12 月 3 日在美、港、新、中、台、日、英商店用 iTunes Search 查「Orlino」，没有对应产品。</dd>
+      <dt>浏览器插件</dt>
+      <dd>公开页面和商店检索里，没有看到官方 Chrome / Edge 插件。</dd>
+    </dl>
+  </div>
+  <h3>和定位相关的边界</h3>
+  <ul>
+    <li>官网演示和示例提示是「illustrative」，不等于该能力已对所有账户开放。<a class="src" href="https://orlino.ai/terms.html">条款第 3 节</a></li>
+    <li>订阅不是各模型官方 App 的订阅，也不保证拥有提供商的全部功能或独立 API。<a class="src" href="https://orlino.ai/support.html">支持页</a></li>
+    <li>用量按积分计，不是不限次数。本地文件和操控桌面应用，通常需要桌面端，部分能力标注仅 Mac。<a class="src" href="https://orlino.ai/pricing/">定价页</a> · <a class="src" href="https://orlino.ai/black-friday/">Black Friday 页</a></li>
+    <li>须满 18 岁。隐私政策写明不面向 18 岁以下用户。<a class="src" href="https://orlino.ai/privacy.html">隐私政策 2026-11-30</a></li>
+  </ul>
+</section>
+
+<section id="history">
+  <h2>3. 历史迭代</h2>
+  <p>法律主体是新加坡公司 <strong>AIVERSE TECH PTE. LTD.</strong>（UEN 202330291H），注册地址 112 Robinson Road #03-01 Robinson 112, Singapore 068902。这与条款、隐私政策、Google Play 开发者信息一致。公开企业记录把它的地址标成注册地址服务（虚拟地址），实缴资本 100 新元，登记官员 7 人，但免费公开页不列董事姓名。主营业代码是游戏软件发行（58201），兼营非游戏软件（58202）。<a class="src" href="https://orlino.ai/terms.html">条款</a> · <a class="src" href="https://www.companies.sg/business/202330291H/AIVERSE-TECH-PTE-LTD-">Companies.sg</a> · <a class="src" href="https://straitsdata.com/companies/sg/aiverse-tech-pte-ltd/202330291H">StraitsData</a></p>
+  <p>创始人、CEO、融资轮次：在已查阅的官网、商店页和免费公司目录里都没有具名信息。Crunchbase 公开页被 Cloudflare 拦住，无法核验是否有条目。请不要把美国公司 Aivana, Inc.（Chris Ybarra，做多模型 API，另有 Wefunder 记录）或印度公司 Orlino Innovations Private Limited（2018 年成立）当成同一家——名称相近，法律主体对不上。</p>
+  <p>同一主体更早使用品牌 AIVANA。美国商标 98349669 由该公司持有，2024 年 1 月 9 日申请，声称首次商业使用 2025 年 2 月 14 日，2026 年 4 月 28 日获准注册。Companies.sg 在 2026 年 10 月 5 日观察到该主体在香港 App Store 有一款「隨想成真遊戲」（App ID 6474719269）；本次用 lookup 接口查询该 ID，未返回记录，可能已下架或仅在部分地区可见。<a class="src" href="https://www.trademarkia.com/aivana-98349669">商标记录</a></p>
+
+  <h3>能交叉核对的时间线</h3>
+  <table>
+    <thead>
+      <tr><th>时间（Asia/Shanghai）</th><th>事件</th><th>依据</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>2023-07-31</td>
+        <td>AIVERSE TECH PTE. LTD. 在新加坡注册。</td>
+        <td><a href="https://opengovsg.com/corporate/202330291H">OpenGovSG / ACRA</a></td>
+      </tr>
+      <tr>
+        <td>2025-02-14</td>
+        <td>AIVANA 商标声称开始商业使用。</td>
+        <td><a href="https://www.trademarkia.com/aivana-98349669">USPTO 相关公开转述</a></td>
+      </tr>
+      <tr>
+        <td>2026-04-28</td>
+        <td>AIVANA 美国商标注册完成。</td>
+        <td>同上</td>
+      </tr>
+      <tr>
+        <td>2026-07-23</td>
+        <td>公司最近一次公开可见的周年申报日。</td>
+        <td><a href="https://www.companies.sg/business/202330291H/AIVERSE-TECH-PTE-LTD-">Companies.sg</a></td>
+      </tr>
+      <tr>
+        <td>2026-09-24 17:40</td>
+        <td>域名 orlino.ai 注册（UTC 09:40:08）。注册商 GoDaddy，Whois 隐私保护，DNS 在 AWS Route 53。</td>
+        <td>Identity Digital RDAP</td>
+      </tr>
+      <tr>
+        <td>2026-09-28</td>
+        <td>官网文章《Orlino vs ChatGPT》自称发布。这是目前看到的、标注最早的产品向内容日期；未经 Wayback 存档独立证实。</td>
+        <td><a href="https://orlino.ai/blog/orlino-vs-chatgpt/">原文</a></td>
+      </tr>
+      <tr>
+        <td>2026-10-08</td>
+        <td>Google Play 页面数据里出现「Oct 8, 2026」，Chrome-Stats 将其记为应用创建日。</td>
+        <td><a href="https://play.google.com/store/apps/details?id=ai.orlino.app">Play</a> · <a href="https://chrome-stats.com/d/ai.orlino.app">Chrome-Stats</a></td>
+      </tr>
+      <tr>
+        <td>2026-10-16</td>
+        <td>现行《服务条款》版本日期。</td>
+        <td><a href="https://orlino.ai/terms.html">条款</a></td>
+      </tr>
+      <tr>
+        <td>2026-11-03</td>
+        <td>公开 changelog 唯一条目：Mac 0.1.0-preview.2、Windows 0.0.11，加入语音输入、统一模型列表、更可靠的停止。</td>
+        <td><a href="https://orlino.ai/changelog/">Changelog</a></td>
+      </tr>
+      <tr>
+        <td>2026-11-16 至 12-01</td>
+        <td>Black Friday 促销，面向 Work / Power 套餐的月付和年付。调研当日活动已结束。</td>
+        <td><a href="https://orlino.ai/black-friday/">活动页</a></td>
+      </tr>
+      <tr>
+        <td>2026-11-19</td>
+        <td>站点地图记录定价页更新。</td>
+        <td><a href="https://orlino.ai/sitemap.xml">sitemap.xml</a></td>
+      </tr>
+      <tr>
+        <td>2026-11-30</td>
+        <td>Play 应用更新到可见文案「Meet the all-new Orlino」，页面数据里的版本为 1.1.1.0；隐私政策同日改版。</td>
+        <td>Play 页面 · <a href="https://orlino.ai/privacy.html">隐私政策</a></td>
+      </tr>
+    </tbody>
+  </table>
+  <p>2026 年 12 月 3 日查询 Wayback Machine 的 availability API，orlino.ai 没有可用快照；CDX 查询也没有返回存档记录。因此早期官网长什么样，目前不能用第三方存档交叉验证。英文博客在站点地图中约 305 篇，带日期的最早 lastmod 是 2026-10-15，多数是工具和 SEO 向教程，不宜当成完整产品发布日志。</p>
+</section>
+
+<section id="scale">
+  <h2>4. 用户体量</h2>
+  <p>官方渠道没有公布注册用户、活跃用户、付费用户或收入。</p>
+  <div class="box">
+    <dl>
+      <dt>Google Play（2026-12-03 打开官方列表）</dt>
+      <dd>页面展示 <strong>1K+ Downloads</strong>，开发者 AIVANA，含应用内购买，内容分级 Everyone，更新于 2026 年 11 月 30 日。列表头部没有星级或评论数。同一页的内部字段是 <code>["1,000+", 1000, 2339, "1K+"]</code>，2339 更像后台安装数，但 Google 对外只保证「1,000+」这个桶。</dd>
+      <dt>Chrome-Stats（数据截止 2026-12-02）</dt>
+      <dd>下载 2,337；版本记为 1.1.0.0（比当天 Play 页的 1.1.1.0 慢一拍）；创建日 2026-10-08；排名约 #886,877。评论区有一条 2026-10-26 的低质量文本，不能当成有效产品评价。</dd>
+      <dt>AppBrain</dt>
+      <dd>同样转写 Play 的 1,000+ 桶，并给出约 2,300 次下载的估算。与 Chrome-Stats 接近，但不是官方数字。</dd>
+      <dt>iOS / 桌面 / Web 活跃</dt>
+      <dd>公开渠道看不到下载量或活跃数据。</dd>
+    </dl>
+  </div>
+  <p><strong>网站流量（Similarweb 估算，统计期 2026 年 10 月，2026-12-03 查阅）：</strong> orlino.ai 全球排名 #3,028,395，当月访问约 7.3K，跳出率 82.62%，每次访问 1.31 页，平均停留 00:00:03。流量来源里 Display（展示广告）占 86.77%。国家分布显示意大利 100%。以这个量级和 3 秒停留来看，估算噪声会很大，只适合判断「站点还很小，而且很大一部分可能来自广告」，不宜引申到真实用户质量。<a class="src" href="https://www.similarweb.com/website/orlino.ai/">Similarweb</a></p>
+  <p><strong>社交（2026-12-03 查阅）：</strong></p>
+  <ul>
+    <li>X <a href="https://x.com/OrlinoAi">@OrlinoAi</a>：3 位关注者，正在关注 1 人，17 条帖子。</li>
+    <li>YouTube <a href="https://youtube.com/@orlinoai">@OrlinoAI</a>：14 位订阅者，20 个视频。</li>
+    <li>TikTok <a href="https://www.tiktok.com/@orlinoai">@orlinoai</a>：3 位粉丝，5 个正在关注，25 个赞。</li>
+    <li>Instagram <a href="https://www.instagram.com/orlinoai">@orlinoai</a>：未登录会被转到登录页，粉丝数这次看不到。</li>
+    <li>Facebook 分享页和 Reddit <a href="https://www.reddit.com/r/Orlino/">r/Orlino</a>：页脚有链接，但这次抓取被拦，订阅或点赞数公开渠道看不到。</li>
+  </ul>
+  <p><strong>Product Hunt：</strong> 用官方产品搜索查「Orlino」和「orlino.ai」，没有同名产品，只有 Orlo、Orloo 等无关结果。直接打开 Product Hunt 网页被 Cloudflare 拦截，所以不能把「搜索无精确匹配」写成已经穷尽全站目录。</p>
+  <p><strong>评价：</strong> Play 官方页未展示评分；桌面应用没有独立的 Mac App Store 页面可查评分。</p>
+</section>
+
+<section id="pricing">
+  <h2>5. 付费情况</h2>
+  <p>收费，按积分。官网定价页（sitemap 记录 2026-11-19 更新，2026-12-03 查阅）写的是网站订阅，单位美元：</p>
+  <ul>
+    <li><strong>免费试用：</strong> 新用户一次性 290 积分，注册后 14 天有效，不是每月额度，也不是长期免费计划。</li>
+    <li><strong>月付：</strong> $10 / 月，每月 6,000 积分，未使用不结转。</li>
+    <li><strong>年付：</strong> 每年预付 $96，相当于 $8 / 月，比月付一年少 $24；仍然是每月发放 6,000 积分，不结转。</li>
+  </ul>
+  <p>定价页写明：App Store 和 Google Play 的价格、优惠可能不同。Google Play 列表上的应用内购买区间是 <strong>$10.00–$96.00 per item</strong>，与网页月付 $10、年付 $96 对得上。<a class="src" href="https://orlino.ai/pricing/">定价页</a> · Play 列表</p>
+  <p>积分怎么扣：Black Friday 页 FAQ 写，1 积分 = $0.005，按模型官方费率计实际 token（输入、缓存命中、输出）。多步 agent 任务里，前序对话会作为后续输入再计费，工具结果也算输入；只看结果或打开生成文件不扣分。按这个换算，290 试用积分约等于 $1.45 的标价用量，每月 6,000 积分约等于 $30。这是官方自己的算法说明，不是第三方测出的成本。<a class="src" href="https://orlino.ai/black-friday/">来源</a></p>
+  <p>当前定价页和 Black Friday FAQ 都说<strong>还不能单独加购积分</strong>；用完了只能等下月额度，或升级更高套餐。但 2026 年 10 月 16 日条款写过公司出售一次性积分包（Purchased Credits），且一次性积分不逾期。两处不一致，应以定价页和活动页的「暂未提供加购」为现在在卖什么，条款更像保留了加购机制。<a class="src" href="https://orlino.ai/terms.html">条款</a></p>
+  <p>Black Friday（2026-11-16 至 12-01，现已结束）出现 Everyday / Work / Power 三档，并写自动操作、设备数、并发任务随档位增加。静态 HTML 里没有抓到各档美元价格，价格卡片应是脚本加载的。活动价只适用于新购和升级，续费不参加；取消在当前账期结束生效，已收款原则上不退，只有平台故障导致无法使用才退。</p>
+  <p>付款渠道：隐私政策提到 Google、Apple 和 Airwallex 处理支付凭证。公开渠道看不到收入、付费转化或付费用户数。</p>
+</section>
+
+<section id="gaps">
+  <h2>6. 资料缺口与互相矛盾之处</h2>
+  <div class="box alert">
+    <p><strong>需要特别小心的冲突</strong></p>
+    <ul>
+      <li>官方下载页把 iOS 和 Android 都标成「Coming soon」，但 Android 已在 Google Play 上架，包名 ai.orlino.app，开发者法律名称就是 Aiverse Tech Pte. Ltd.。</li>
+      <li>定价页只有月付 $10 / 年付 $96 一档会员；Black Friday 页却是 Everyday / Work / Power 三档。活动已结束，日常售卖以定价页为准，但历史活动说明产品可能还有未在定价页展示的档位。</li>
+      <li>条款允许出售一次性积分，定价页和活动 FAQ 说现在还不能买。更可信的「现在买得到什么」是定价页。</li>
+      <li>首页强调五个模型家族，模型指南里又出现 Gemini 4。账户内实际可用模型，只能以产品里的列表为准。</li>
+    </ul>
+  </div>
+  <p>公开渠道看不到的：创始人和团队名单、融资、官方用户数和收入、iOS 应用、桌面下载量、Web 活跃、Instagram / Facebook / Reddit 的粉丝或成员数、独立评测或新闻报道、Wayback 历史快照。</p>
+  <p>相似名称但应排除：Aivana, Inc.（美国，Chris Ybarra）；Orlino Innovations Private Limited（印度，2018 年）。本次主体以条款和 Play 开发者信息中的新加坡公司为准。</p>
+</section>
+
+<section id="sources">
+  <h2>查阅过的主要链接</h2>
+  <p>下面是实际打开或成功抓取过的页面。标注「失败」的，内容不以该页为准。</p>
+  <h3>官网</h3>
+  <ol class="sources">
+    <li><a href="https://www.orlino.ai/">https://www.orlino.ai/</a> 与 <a href="https://orlino.ai/">https://orlino.ai/</a></li>
+    <li><a href="https://orlino.ai/features/">https://orlino.ai/features/</a></li>
+    <li><a href="https://orlino.ai/pricing/">https://orlino.ai/pricing/</a></li>
+    <li><a href="https://orlino.ai/about/">https://orlino.ai/about/</a></li>
+    <li><a href="https://orlino.ai/changelog/">https://orlino.ai/changelog/</a></li>
+    <li><a href="https://orlino.ai/resources.html">https://orlino.ai/resources.html</a>（下载页）</li>
+    <li><a href="https://orlino.ai/support.html">https://orlino.ai/support.html</a></li>
+    <li><a href="https://orlino.ai/terms.html">https://orlino.ai/terms.html</a></li>
+    <li><a href="https://orlino.ai/privacy.html">https://orlino.ai/privacy.html</a></li>
+    <li><a href="https://orlino.ai/integrations/">https://orlino.ai/integrations/</a></li>
+    <li><a href="https://orlino.ai/models/">https://orlino.ai/models/</a></li>
+    <li><a href="https://orlino.ai/solutions/">https://orlino.ai/solutions/</a></li>
+    <li><a href="https://orlino.ai/tools/">https://orlino.ai/tools/</a></li>
+    <li><a href="https://orlino.ai/compare/">https://orlino.ai/compare/</a></li>
+    <li><a href="https://orlino.ai/blog/orlino-vs-chatgpt/">https://orlino.ai/blog/orlino-vs-chatgpt/</a></li>
+    <li><a href="https://orlino.ai/blog/openai-dots-alternative/">https://orlino.ai/blog/openai-dots-alternative/</a></li>
+    <li><a href="https://orlino.ai/black-friday/">https://orlino.ai/black-friday/</a></li>
+    <li><a href="https://orlino.ai/robots.txt">https://orlino.ai/robots.txt</a>、<a href="https://orlino.ai/sitemap.xml">sitemap.xml</a>、<a href="https://orlino.ai/sitemap-blog.xml">sitemap-blog.xml</a></li>
+    <li><a href="https://cloud.orlino.ai/gateway/auth/login">https://cloud.orlino.ai/gateway/auth/login</a></li>
+  </ol>
+  <h3>商店、流量、社交、公司</h3>
+  <ol class="sources" start="20">
+    <li><a href="https://play.google.com/store/apps/details?id=ai.orlino.app">https://play.google.com/store/apps/details?id=ai.orlino.app</a></li>
+    <li><a href="https://chrome-stats.com/d/ai.orlino.app">https://chrome-stats.com/d/ai.orlino.app</a></li>
+    <li><a href="https://www.appbrain.com/app/orlino/ai.orlino.app">https://www.appbrain.com/app/orlino/ai.orlino.app</a></li>
+    <li><a href="https://www.similarweb.com/website/orlino.ai/">https://www.similarweb.com/website/orlino.ai/</a></li>
+    <li><a href="https://x.com/OrlinoAi">https://x.com/OrlinoAi</a></li>
+    <li><a href="https://youtube.com/@orlinoai">https://youtube.com/@orlinoai</a></li>
+    <li><a href="https://www.tiktok.com/@orlinoai">https://www.tiktok.com/@orlinoai</a></li>
+    <li><a href="https://www.instagram.com/orlinoai">https://www.instagram.com/orlinoai</a>（需登录，计数未取到）</li>
+    <li><a href="https://www.facebook.com/share/14bGGpvvkqz/">Facebook 分享页</a>（抓取失败）</li>
+    <li><a href="https://www.reddit.com/r/Orlino/">https://www.reddit.com/r/Orlino/</a>（抓取被拦）</li>
+    <li>Product Hunt 搜索「Orlino」「orlino.ai」（网页被 Cloudflare 拦截；改用官方产品搜索，无精确匹配）</li>
+    <li><a href="https://www.companies.sg/business/202330291H/AIVERSE-TECH-PTE-LTD-">Companies.sg 公司页</a></li>
+    <li><a href="https://straitsdata.com/companies/sg/aiverse-tech-pte-ltd/202330291H">StraitsData 公司页</a></li>
+    <li><a href="https://opengovsg.com/corporate/202330291H">OpenGovSG 公司页</a></li>
+    <li><a href="https://www.trademarkia.com/aivana-98349669">AIVANA 商标页</a></li>
+    <li>Identity Digital RDAP：orlino.ai 注册与到期信息</li>
+    <li>archive.org availability API：orlino.ai（无快照）</li>
+    <li><a href="https://www.crunchbase.com/organization/aiverse-tech">Crunchbase 尝试页</a>（Cloudflare 拦截，内容未读取）</li>
+    <li><a href="https://www.aivana.net/">https://www.aivana.net/</a>（返回 500，内容未读取）</li>
+  </ol>
+</section>
+</main>
+
+<footer>
+  本页只整理 2026 年 12 月 3 日能核对到的公开信息，供内部阅读。数字会变，引用前请打开原链接复核。
+</footer>
+</body>
+</html>
